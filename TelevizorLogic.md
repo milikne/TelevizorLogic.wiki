@@ -1,0 +1,1 @@
+Ovo je logika Televizor projekta.
